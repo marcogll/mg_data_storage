@@ -17,6 +17,9 @@
 
 <h1 align="center">mg_data_storage</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Centralized asset and data storage for Soul:23 projects — logos, media, and shared resources served via raw URLs.
 </p>
